@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Uno Gurme Hamburger Ekmeği 4 x 110 G",
+    "price": 83.5,
+    "image": "https://images.migrosone.com/sanalmarket/product/05058586/5058586_1-09dec5-1650x1650.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Nescafe 2'si 1 Arada Paket 15 x 10 G",
+    "price": 145.55,
+    "image": "https://images.migrosone.com/sanalmarket/product/03220072/03220072_1-459053-1650x1650.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Pril Bulaşık Makinesi Tuz 2 Kg",
+    "price": 92.95,
+    "image": "https://images.migrosone.com/sanalmarket/product/30441897/30441897-57ad1f-1650x1650.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Kuzu İncik Kg",
+    "price": 699.95,
+    "image": "https://images.migrosone.com/sanalmarket/product/24010052/24010052-698788-1650x1650.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Sarelle Kakaolu Fındık Ezmesi 700 G",
+    "price": 285.0,
+    "image": "https://images.migrosone.com/sanalmarket/product/07155780/7155780_1-2fbe86-1650x1650.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Uzman Kasap İzmir Köfte 320 G",
+    "price": 228.95,
+    "image": "https://images.migrosone.com/sanalmarket/product/25030443/25030443-06fe61-1650x1650.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Köseli Tam Yağlı Olgunlaştırılmış Beyaz Peynir Kg",
+    "price": 289.0,
+    "image": "https://images.migrosone.com/sanalmarket/product/10010168/10010168_1-887759-1650x1650.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Dana Yemelik Gerdan Kg",
+    "price": 449.95,
+    "image": "https://images.migrosone.com/sanalmarket/product/25010588/25010588-b5b19d-1650x1650.jpg"
+  }
+]
